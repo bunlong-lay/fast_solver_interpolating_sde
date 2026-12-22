@@ -41,7 +41,7 @@ python3 eval.py --test_dir <test_directory> --N <number of diffusion timesteps> 
 
 
 ## How to use the train.py
-Pretrained checkpoint will be uploaded soon. If you want to train an interpolating SDE (such as fOUVE), then:
+If you want to train an interpolating SDE (such as fOUVE), then:
 
 ```
 python train.py --base_dir <path_to_dataset/EARS-WHAM_v2_16k> --batch_size 32 --normalize noisy --backbone ncsnpp_v2 --format ears --fs 16000 --num_frames 128 --hop_length 256 --n_fft 510 --spec_abs_exponent 0.5 --spec_factor 0.1 --audiologs_every_epoch 5 --speclogs_every_epoch 5 --wandb_entity <enter_your_wandb_name> --wandb_project_name <enter_your_project_name> --num_eval_files 5 --save_every_n_epochs 0 --wandb_name <enter_your_wandb_name> --loss_type dsm --sde fouve --gains 0 0 --output_scale sigma --ckpt_destination <path_to_ckpt_folder> --N_inf 60 --loss_weight_type one --t_eps 0.03 --theta 2.0 --sigma-min 0.0001 --sigma-max 0.4
